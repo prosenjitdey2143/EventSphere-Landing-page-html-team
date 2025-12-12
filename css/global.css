@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+html, body {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+    color: inherit;
+}
+ul{
+    list-style: none;
+}
+/* .container{
+    width: 100%;
+    padding-inline: 15px;
+    margin: 0 auto;
+} */
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+.col-50{
+    width: 50%;
+    padding: 0 15px;
+}
+.col-7{
+    width: calc(8.33% * 7);
+    padding: 0 15px;
+}
+.col-6{
+    width: calc(8.33% * 6);
+    padding: 0 15px;
+}
+
+.col-4{
+    width: calc(8.33% * 4);
+    padding: 0 15px;
+}
+.col-3{
+    width: calc(8.33% * 3);
+    padding: 0 15px;
+}
+.col-2{
+    width: calc(8.33% * 2);
+    padding: 0 15px;
+}
