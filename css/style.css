@@ -8,6 +8,7 @@
     --color-primary:#2B0044;
     --color-bg:#1C002D;
     --color-white:#FFFFFF;
+    --bg-carousel:#786A98;
 }
 body{
     font-family: var(--font-poppins);
@@ -158,4 +159,37 @@ nav,.nav-collapsed > ul,.nav-btn{
     border-radius: 18px;
     box-shadow: 0px 4px 46.6px 5px #c38aff6b;
     margin-right: 31px;
+}
+
+/* carousel section  */
+.carousel{
+    background: var(--bg-carousel);
+    padding-block: 30px;
+    display: flex;
+    overflow-x: auto;
+}
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+.carousel-group{
+    display: flex;align-items: center;
+    justify-content: center;
+    animation: slide 10s infinite linear  ;
+    
+}
+.carousel-items{
+    width: 200px;
+    margin-right: 108px;
+}
+.carousel-items>img{
+    width: 100%;
+    object-fit: contain;
+}
+@keyframes slide {
+    form{
+        translate: 0;
+    }
+    to{
+        translate: -100%;
+    }
 }
