@@ -2,6 +2,8 @@
 
 This repository contains the HTML and CSS conversion of the main landing page and event discovery section designed in Figma. The goal is to produce pixel-perfect, clean, and responsive code.
 
+[Live Demo](https://prosenjitdey2143.github.io/EventSphere-Landing-page-html-team/)
+
 ## 🎯 Project Overview
 
 This project is the front-end implementation for an event discovery and booking platform. The design features a modern, dark, and vibrant aesthetic to highlight major events and venues.
@@ -61,4 +63,5 @@ This project is a private team effort for now.
 ## 📜 License
 
 This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
+
 
