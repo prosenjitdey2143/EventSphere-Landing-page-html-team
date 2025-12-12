@@ -19,6 +19,18 @@ body{
     padding-inline: 15px;
     margin: 0 auto;
 }
+.title1{
+    font-size: 96px;
+    font-family: var(--font-montserrat);
+    font-weight: 800;
+    
+}
+.title2{
+    font-size: 42px;
+    font-family: var(--font-montserrat);
+    font-weight: 700;
+    
+}
 /* header css  */
 header{
     position: absolute;
@@ -118,9 +130,6 @@ nav,.nav-collapsed > ul,.nav-btn{
     margin-bottom: 22px;
 }
 .banner-contn .title1{
-    font-size: 96px;
-    font-family: var(--font-montserrat);
-    font-weight: 800;
     letter-spacing: 0.8px;
     width: fit-content;
     text-transform: uppercase;
