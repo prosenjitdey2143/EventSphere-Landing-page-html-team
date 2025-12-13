@@ -41,7 +41,14 @@ body{
     font-weight: 700;
     
 }
-
+.primary-btn{
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: capitalize;
+    padding: 12.5px 28px;
+    border-radius: 28px;
+    border: 1px solid #59008E ;
+}
 /* header css  */
 header{
     position: absolute;
@@ -246,6 +253,7 @@ nav,.nav-collapsed > ul,.nav-btn{
 }
 .events-activity .container{
     padding-top: 119px;
+    padding-bottom: 72px;
     color: var(--color-white);
 }
 .events-activity .row{
@@ -289,13 +297,15 @@ nav,.nav-collapsed > ul,.nav-btn{
     margin-bottom: 32px;
     
 }
-.venue{
-    width: fit-content;
-    font-size: 20px;
-    font-weight: 700;
+.expr-btn{
+ margin-top: 58px;
+ display: flex;
+ justify-content: center;
+}
+.expr-btn>a{
+    border-radius: 28px !important;
+    font-size: 36px;
+    font-family: var(--font-inter);
     text-transform: capitalize;
-    padding: 12.5px 28px;
-    border-radius: 28px;
-    border: 1px solid #59008E ;
-    
+    padding: 19.5px 47.5px !important;
 }
