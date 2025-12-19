@@ -46,7 +46,7 @@ You only need a modern web browser to view the project.
 ## 🔗 Design Source
 
 The implementation is based on the following Figma design:
-* [(https://www.figma.com/design/yoi0GNBW6j049QjgBhzhqh/SDLC-Design--Copy-?node-id=32-302&t=b6hpXVXY98vCdU0g-0)]
+* [(https://www.figma.com/design/9vhDJoHhEVzNHYQVUGIMMn/SDLC-Design?node-id=0-1&p=f&t=dt7uQ06WOHEfvg4Y-0)]
 
 ## 🛠 Project Status
 
@@ -63,5 +63,6 @@ This project is a private team effort for now.
 ## 📜 License
 
 This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
+
 
 
